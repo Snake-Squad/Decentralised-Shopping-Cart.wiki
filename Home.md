@@ -1,1 +1,3 @@
-Welcome to the Decentralised-Shopping-Cart wiki!
+Here is the proposal draft.
+
+
