@@ -1,8 +1,8 @@
 For this project, you are going to install the following things:
 
-* Node.js
-* npm
+* Node.js and npm
 * web3.js
+* Solidity
 * testrpc (Used for testing project locally if you want to make any progress)
 * MetaMask (Used for getting a virtual environment called Ropsten Test Net)
 
@@ -53,7 +53,13 @@ Here is just a sample version, you may have an upgraded one depends on which ver
 
 ### 2. Install web3.js
 
-### 3. Install testrpc
+### 3. Solidity
 
-### 4. Install MataMask to use Ropsten Test Net
+If you want to edit solidity, you can use [Remix Solidity IDE](https://remix.ethereum.org/) to edit and compile online.
+
+Or you can check [Installing the Solidity Compiler](http://solidity.readthedocs.io/en/develop/installing-solidity.html) for more information.
+
+### 4. Install testrpc
+
+### 5. Install MataMask to use Ropsten Test Net
 
