@@ -1,3 +1,11 @@
+For this project, you are going to install the following things:
+
+* Node.js
+* npm
+* web3.js
+* testrpc (Used for testing project locally if you want to make any progress)
+* MetaMask (Used for getting a virtual environment called Ropsten Test Net)
+
 ### 1. Install Node.js
 
 As we decided to use web3.js, we are going to use **npm** to install web3.js, which need **Node.js**. Here we give you guys three installation guides on _**Ubuntu**_ and _**Mac**_.
@@ -36,9 +44,9 @@ After finish the previous steps, you can check the version of node.js and npm by
 
 ```
 $ node --version
-v5.5.0
-$ npm --version
-3.5.3
+v9.8.0
+$ sudo npm --version
+5.6.0
 ```
 
 Here is just a sample version, you may have an upgraded one depends on which version you installed.
