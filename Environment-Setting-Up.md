@@ -1,5 +1,3 @@
-## Environment Setting Up
-
 After installing all of the things you need, you are going to link HTML/CSC, web3.js, Solidity, and testrpc/Ropsten Test Net together.
 
 ### Link HTML/CSC with web3.js
