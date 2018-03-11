@@ -1,6 +1,3 @@
-## Installations
-Here are all of the things you need to install to run the project. 
-
 ### 1. Install Node.js
 
 As we decided to use web3.js, we are going to use **npm** to install web3.js, which need **Node.js**. Here we give you guys three installation guides on _**Ubuntu**_ and _**Mac**_.
