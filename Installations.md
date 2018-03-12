@@ -61,5 +61,9 @@ Or you can check [Installing the Solidity Compiler](http://solidity.readthedocs.
 
 ### 4. Install testrpc
 
+```
+npm install -g ethereumjs-testrpc
+```
+
 ### 5. Install MataMask to use Ropsten Test Net
 
