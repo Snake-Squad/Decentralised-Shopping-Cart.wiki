@@ -53,6 +53,26 @@ Here is just a sample version, you may have an upgraded one depends on which ver
 
 ### 2. Install web3.js
 
+Go to your project directory, and initialise a .json file first using
+
+```
+npm init
+```
+
+then, you can install web3.js using
+
+```
+npm install web3
+```
+
+or
+
+```
+npm install ethereum/web3.js --save
+```
+
+if the previous one does not work.
+
 ### 3. Solidity
 
 If you want to edit solidity, you can use [Remix Solidity IDE](https://remix.ethereum.org/) to edit and compile online.
