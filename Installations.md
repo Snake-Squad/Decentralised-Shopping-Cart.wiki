@@ -8,7 +8,7 @@ For this project, you are going to install the following things:
 
 ### 1. Install Node.js
 
-As we decided to use web3.js, we are going to use **npm** to install web3.js, which need **Node.js**. Here we give you guys three installation guides on _**Ubuntu**_ and _**Mac**_.
+As we decided to use web3.js, we are going to use **npm** to install web3.js, which need **Node.js**. Here we give you guys three installation guides on _**Ubuntu**_, _**Mac**_ and _**Windows**_.
 
 * **Install on Ubuntu**
 
@@ -38,7 +38,11 @@ Install npm
 brew install npm
 ```
 
-* Check installations
+* **Install on Windows**
+
+you can find npm and Node.js download instructions from [here](http://blog.teamtreehouse.com/install-node-js-npm-windows).
+
+* **Check installations**
 
 After finish the previous steps, you can check the version of node.js and npm by
 
