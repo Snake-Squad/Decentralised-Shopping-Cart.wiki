@@ -101,7 +101,7 @@ We used [Ganache](http://truffleframework.com/ganache), a personal blockchain fo
 
 ### 4. Install and Use MetaMask
 
-You can watch how to [Install MetaMask](https://www.youtube.com/watch?v=Vj9ztSdKSPU) or read how to [Install MetaMask and Set It up]() 
+You can watch how to [Install MetaMask](https://www.youtube.com/watch?v=Vj9ztSdKSPU) or read how to [Install MetaMask and Set It up](https://github.com/Snake-Squad/Decentralised-Shopping-Cart/blob/master/ForWiki/Install%20and%20Setup%20MetaMask.pdf) 
 
 ### 5. Apply and Use Firebase
 
