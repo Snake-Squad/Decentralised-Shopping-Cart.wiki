@@ -96,13 +96,20 @@ Once you cloned our code, you no not need to install web3.js because we already 
 
 ### 3. Ganache
 
+We used [Ganache](http://truffleframework.com/ganache), a personal blockchain for Ethereum development you can use to deploy contracts, develop applications, and run tests. You can use the super link to download it.
+
 
 ### 4. Install and Use MetaMask
 
+You can watch how to [Install MetaMask](https://www.youtube.com/watch?v=Vj9ztSdKSPU) or read how to [Install MetaMask and Set It up]() 
 
 ### 5. Apply and Use Firebase
 
+If you cloned our code, you do not need to apply for it.
+
 ### 6. Apply and Use Filestack
+
+If you cloned our code, you do not need to apply for it.
 
 ### 7 Use Remix IDE to Compile and Test Solidity online
 
