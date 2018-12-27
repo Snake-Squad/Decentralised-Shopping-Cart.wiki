@@ -10,4 +10,6 @@ Our project is aim to design and implement a **Decentralised Shopping Cart** app
 
 ## Report
 
-![Project Report](https://github.com/Snake-Squad/Decentralised-Shopping-Cart/blob/master/Project%20Report.pdf)
+[embed]
+https://github.com/Snake-Squad/Decentralised-Shopping-Cart/blob/master/Project%20Report.pdf
+[/embed]
