@@ -8,8 +8,6 @@
 ## Introduction
 Our project is aim to design and implement a **Decentralised Shopping Cart** application, which is similar to a classical shopping cart application. Our app supports operations such as adding items, removing items, calculating prices, searching items, purchasing etc. In addition, in our application, all trades happen directly between buyers and sellers with no middleman to take a cut from each sale. In terms of security, essential components have been distributed using the blockchain, which makes the application practically impossible and expensive to attack.
 
-## Report
+## Report & User Guidance
 
-[embed]
 https://github.com/Snake-Squad/Decentralised-Shopping-Cart/blob/master/Project%20Report.pdf
-[/embed]
